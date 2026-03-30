@@ -1,0 +1,26 @@
+@use "sass:color";
+@use "sass:math";
+
+// Convertir px a rem
+@function rem($px) {
+  @return math.div($px, 16) * 1rem;
+}
+
+// Convertir px a em
+@function em($px, $base: 16) {
+  @return ($px / $base) * 1em;
+}
+
+// Helpers modificar color
+@function aclarar($color, $amount) {
+  @return color.mix(white, $color, $amount);
+}
+
+@function sombrear($color, $amount) {
+  @return color.mix(black, $color, $amount);
+}
+
+// Espaciar elementos
+@function espaciar($multiplicador) {
+  @return $multiplicador * 0.5rem;
+}

@@ -1,0 +1,161 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <meta name="description"
+    content="Descubre el Dolmen de La Cabaña en Burgos: historia, curiosidades y cómo llegar a este monumento megalítico.">
+  <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="./assets/styles/main.scss" />
+  <!-- do not remove this line! -->
+  <title>Dolmen de La Cabaña</title>
+</head>
+
+<body>
+  <!-- HERO -->
+  <header class="hero">
+    <h1 class="hero__title">Dolmen de La Cabaña</h1>
+    <p class="hero__subtitle">Un monumento megalítico en Sargentes de la Lora.</p>
+    <a href="#historia" class="hero__button" aria-label="Ir a la sección historia">Descubrir</a>
+  </header>
+
+  <nav class="nav">
+    <ul class="nav__list">
+      <li><a href="#historia">Historia</a></li>
+      <li><a href="#curiosidades">Curiosidades</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#localizacion">Cómo llegar</a></li>
+      <li><a href="#consejos">Consejos para la visita</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- HISTORIA -->
+    <section id="historia" class="section section--historia">
+      <h2 class="section__title">Historia</h2>
+      <p class="section__text">
+        El Dolmen de La Cabaña es un monumento megalítico situado en
+        Sargentes de la Lora, en la provincia de Burgos.
+        Estas estructuras funerarias fueron construidas durante
+        la prehistoria y utilizadas como lugares de enterramiento colectivo.
+      </p>
+    </section>
+
+    <!-- CURIOSIDADES -->
+    <!-- Se ha ampliado la sección de curiosidades con contenido relevante sobre el contexto histórico, cultural y constructivo del dolmen. Esta información complementa la sección de historia y aporta valor añadido al usuario, mejorando la comprensión del paraje. Se ha optado por una estructura basada en tarjetas (cards) para la sección de curiosidades, ya que permite presentar la información de forma más visual, modular y reutilizable. Esta decisión mejora la experiencia de usuario y facilita la adaptación responsive mediante el uso de CSS Grid. -->
+    <!-- Se ha incorporado la librería Font Awesome como dependencia externa para añadir iconografía a la interfaz. Esto permite mejorar la jerarquía visual y facilitar la comprensión del contenido, especialmente en la sección de curiosidades. -->
+    <section id="curiosidades" class="curiosidades" aria-labelledby="curiosidades-title">
+      <h2 id="curiosidades-title" class="curiosidades__title">Curiosidades</h2>
+
+      <div class="curiosidades__grid">
+
+        <div class="curiosidades__card">
+          <h3 class="curiosidades__card-title"><i class="fas fa-clock"></i>&nbsp;Antigüedad</h3>
+          <p class="curiosidades__card-text">
+            El Dolmen de La Cabaña tiene una antigüedad aproximada de más de 5.000 años,
+            situándose en el Neolítico final; data de la Edad del Cobre, aproximadamente 2500-2000 a.C., siendo uno de
+            los testimonios más antiguos de la presencia humana en la zona.
+          </p>
+        </div>
+
+        <div class="curiosidades__card">
+          <h3 class="curiosidades__card-title"><i class="fas fa-skull-crossbones"></i>&nbsp;Rituales funerarios</h3>
+          <p class="curiosidades__card-text">
+            Este tipo de monumentos se utilizaban como enterramientos colectivos.
+            En su interior se realizaban rituales relacionados con la muerte y el
+            culto a los antepasados.
+          </p>
+        </div>
+
+        <div class="curiosidades__card">
+          <h3 class="curiosidades__card-title"><i class="fas fa-sun"></i>&nbsp;Orientación solar</h3>
+          <p class="curiosidades__card-text">
+            El dolmen está orientado hacia el este, lo que podría tener un significado simbólico relacionado con el sol
+            naciente y la vida tras la muerte.
+            Muchos dólmenes están orientados hacia la salida del sol, lo que sugiere
+            una posible relación simbólica con los ciclos naturales y el paso del tiempo.
+          </p>
+        </div>
+
+        <div class="curiosidades__card">
+          <h3 class="curiosidades__card-title"><i class="fas fa-mountain"></i>&nbsp;Entorno megalítico</h3>
+          <p class="curiosidades__card-text">
+            El Dolmen de La Cabaña forma parte de un conjunto más amplio de monumentos
+            megalíticos en la provincia de Burgos, lo que indica la importancia de esta
+            zona en la prehistoria.
+          </p>
+        </div>
+
+        <div class="curiosidades__card">
+          <h3 class="curiosidades__card-title"><i class="fa-solid fa-hammer"></i>&nbsp;Construcción</h3>
+          <p class="curiosidades__card-text">
+            Está formado por grandes piedras colocadas verticalmente y cubiertas por una
+            losa horizontal, sin el uso de herramientas modernas ni mortero.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="galeria">
+      <h2 class="galeria__title">Galería</h2>
+
+      <div class="galeria__grid">
+        <figure class="galeria__item">
+          <img class="galeria__image" src="./assets/images/dolmen1.jpg?width=800"
+            srcset="./assets/images/dolmen1.jpg?width=400 400w, ./assets/images/dolmen1.jpg?width=800 800w, ./assets/images/dolmen1.jpg?width=1200 1200w"
+            sizes="(max-width: 768px) 100vw, 50vw" alt="Dolmen de La Cabaña" loading="lazy">
+        </figure>
+        <figure class="galeria__item">
+          <img class="galeria__image" src="./assets/images/dolmen2.jpg?width=800"
+            srcset="./assets/images/dolmen2.jpg?width=400 400w, ./assets/images/dolmen2.jpg?width=800 800w, ./assets/images/dolmen2.jpg?width=1200 1200w"
+            sizes="(max-width: 768px) 100vw, 50vw" alt="Entrada del dolmen de La Cabaña" loading="lazy">
+        </figure>
+        <figure class="galeria__item">
+          <img class="galeria__image" src="./assets/images/dolmen3.jpg?width=800"
+            srcset="./assets/images/dolmen3.jpg?width=400 400w, ./assets/images/dolmen3.jpg?width=800 800w, ./assets/images/dolmen3.jpg?width=1200 1200w"
+            sizes="(max-width: 768px) 100vw, 50vw" alt="Vista de pájaro del dolmen de La Cabaña" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- LOCALIZACIÓN -->
+    <section id="localizacion" class="localizacion">
+      <h2 class="localizacion__title">Cómo llegar</h2>
+
+      <p class="localizacion__text">
+        El dolmen se encuentra noroeste del municipio de Sargentes de la Lora,
+        en un entorno natural característico del norte de la provincia de Burgos.</p>
+
+      <!-- Se ha incorporado un mapa interactivo mediante Google Maps utilizando un iframe con coordenadas reales del emplazamiento. Esto mejora la experiencia de usuario, permitiendo ubicar fácilmente el paraje y acceder a navegación externa. -->
+      <div class="localizacion__map">
+        <iframe src="https://www.google.com/maps?q=42.7721,-3.8968&hl=es&z=15&output=embed" width="100%" height="300"
+          style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+        <a href="https://www.google.com/maps?q=42.7721,-3.8968" class="localizacion__link" target="_blank"
+          rel="noopener noreferrer">
+          Ver en Google Maps
+        </a>
+      </div>
+    </section>
+
+    <section id="consejos" class="consejos">
+      <h2 class="consejos__title">Consejos para la visita</h2>
+
+      <ul class="consejos__list">
+        <li>Visitar al amanecer o atardecer para mejores vistas.</li>
+        <li>Llevar calzado cómodo para terreno irregular.</li>
+        <li>Respetar el entorno natural y el patrimonio.</li>
+        <li>Consultar el clima antes de la visita.</li>
+      </ul>
+    </section>
+  </main>
+
+  <include src="./views/footer.html"></include>
+  <script type="module" src="./assets/scripts/main.js"></script>
+  <!-- do not remove this line! -->
+</body>
+
+</html>
